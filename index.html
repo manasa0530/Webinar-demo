@@ -243,122 +243,153 @@
             </div>
             <div class="container3">
                 <div>
-                <div class="q-box">
-                    <p class="d-inline-flex gap-1">
-  <div data-bs-toggle="collapse" data-bs-target="#collapseExample1" aria-expanded="false" aria-controls="collapseExample">
-    <div class="arrow-one"><p class="font-size-22"><b>Question ONE?</b></p>
-        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" style="color: black; font-weight:bold" class="bi bi-chevron-down" viewBox="0 0 16 16">
-  <path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/>
-</svg>
-    </div>
-</p>
-<div class="collapse" id="collapseExample1">
-  <div class="card card-body font-size-18">
-There are many options for creating your website easily. You can hire a web developer, create wordpress website, or take the help of free website builders like us if you do not have advanced design and technical knowledge.  </div>
-</div>
-</div>
-                <div class="hr-tag"></div>
-                <p class="d-inline-flex gap-1">
-  <div data-bs-toggle="collapse" data-bs-target="#collapseExample2" aria-expanded="false" aria-controls="collapseExample">
-   <div class="arrow-one"><p class="font-size-22"><b>Question TWO?</b></p>
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-chevron-down" viewBox="0 0 16 16">
-  <path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/>
-</svg></div>
-</p>
-<div class="collapse" id="collapseExample2">
-  <div class="card card-body font-size-18">
-Yes, you can create a free website with the help of free website builders like us. It will help you to create your Online Store fast and easily. Moreover, you can test your product or customer before investing or spending your money and efforts.  </div>
-</div>
-</div>
-<div class="hr-tag"></div>
+                  <div class="q-box" id="faqAccordion">  <!-- Added id here -->
 
-                <p class="d-inline-flex gap-1">
-  <div data-bs-toggle="collapse" data-bs-target="#collapseExample3" aria-expanded="false" aria-controls="collapseExample">
-   <div class="arrow-one"><p class="font-size-22"><b>Question THREE?</b></p>
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" style="color: black; font-weight:bold" class="bi bi-chevron-down" viewBox="0 0 16 16">
-  <path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/>
-</svg></div>
-</p>
-<div class="collapse" id="collapseExample3">
-  <div class="card card-body font-size-18">
-Yes, you can definitely create it without coding. You can take the help of website builders like us to create a professional website. These builders have pre-made templates for designing.  </div>
-</div>
-</div>
-<div class="hr-tag"></div>
-                <p class="d-inline-flex gap-1">
-  <div data-bs-toggle="collapse" data-bs-target="#collapseExample4" aria-expanded="false" aria-controls="collapseExample">
-   <div class="arrow-one"><p class="font-size-22"><b>Question FOUR??</b></p><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" style="color: black; font-weight:bold" class="bi bi-chevron-down" viewBox="0 0 16 16">
-  <path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/>
-</svg>
-</div>
+  <p class="d-inline-flex gap-1">
+    <div data-bs-toggle="collapse" data-bs-target="#collapseExample1" aria-expanded="false" aria-controls="collapseExample1">
+      <div class="arrow-one">
+        <p class="font-size-22"><b>Question ONE?</b></p>
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" style="color: black; font-weight:bold" class="bi bi-chevron-down" viewBox="0 0 16 16">
+          <path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/>
+        </svg>
+      </div>
+    </div>
+  </p>
+  <div class="collapse" id="collapseExample1" data-bs-parent="#faqAccordion"> <!-- Added data-bs-parent -->
+    <div class="card card-body font-size-18">
+There are many options for creating your website easily. You can hire a web developer, create wordpress website, or take the help of free website builders like us if you do not have advanced design and technical knowledge.  </div>
+    </div>
+  <div class="hr-tag"></div>
+
+  <p class="d-inline-flex gap-1">
+    <div data-bs-toggle="collapse" data-bs-target="#collapseExample2" aria-expanded="false" aria-controls="collapseExample2">
+      <div class="arrow-one">
+        <p class="font-size-22"><b>Question TWO?</b></p>
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-chevron-down" viewBox="0 0 16 16">
+          <path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/>
+        </svg>
+      </div>
+    </div>
+  </p>
+  <div class="collapse" id="collapseExample2" data-bs-parent="#faqAccordion"> <!-- Added data-bs-parent -->
+    <div class="card card-body font-size-18">
+      Yes, you can create a free website with the help of free website builders like us. It will help you to create your Online Store fast and easily. Moreover, you can test your product or customer before investing or spending your money and efforts.
+    </div>
+  </div>
+
+  <div class="hr-tag"></div>
+
+    <p class="d-inline-flex gap-1">
+    <div data-bs-toggle="collapse" data-bs-target="#collapseExample3" aria-expanded="false" aria-controls="collapseExample3">
+      <div class="arrow-one">
+        <p class="font-size-22"><b>Question THREE?</b></p>
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" style="color: black; font-weight:bold" class="bi bi-chevron-down" viewBox="0 0 16 16">
+          <path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/>
+        </svg>
+      </div>
+    </div>
+  </p>
+  <div class="collapse" id="collapseExample3" data-bs-parent="#faqAccordion"> <!-- Added data-bs-parent -->
+    <div class="card card-body font-size-18">
+      Yes, you can definitely create it without coding. You can take the help of website builders like us to create a professional website. These builders have pre-made templates for designing.
+    </div>
+  </div>
+
+  <div class="hr-tag"></div>
+
+  <p class="d-inline-flex gap-1">
+    <div data-bs-toggle="collapse" data-bs-target="#collapseExample4" aria-expanded="false" aria-controls="collapseExample4">
+      <div class="arrow-one">
+        <p class="font-size-22"><b>Question FOUR?</b></p>
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-chevron-down" viewBox="0 0 16 16">
+          <path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/>
+        </svg>
+      </div>
+    </div>
+  </p>
+  <div class="collapse" id="collapseExample4" data-bs-parent="#faqAccordion"> <!-- Added data-bs-parent -->
+    <div class="card card-body font-size-18">
+      It depends on the functionalities and way of developing the website. However, you can create your website in 30 seconds using our platform.
+    </div>
+  </div>
+
+  <div class="hr-tag"></div>
   
-</p>
-<div class="collapse" id="collapseExample4">
-  <div class="card card-body font-size-18">
-It depends on the functionalities and way of developing the website. However, you can create your website in 30 seconds using our platform.  </div>
-</div>
-</div>
-<div class="hr-tag"></div>
-                <p class="d-inline-flex gap-1">
-  <div data-bs-toggle="collapse" data-bs-target="#collapseExample5" aria-expanded="false" aria-controls="collapseExample">
-   <div class="arrow-one"><p class="font-size-22"><b>Question FIVE?</b></p>
-    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" style="color: black; font-weight:bold" class="bi bi-chevron-down" viewBox="0 0 16 16">
-  <path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/>
-</svg>
-</div>
+
+    <p class="d-inline-flex gap-1">
+    <div data-bs-toggle="collapse" data-bs-target="#collapseExample5" aria-expanded="false" aria-controls="collapseExample5">
+      <div class="arrow-one">
+        <p class="font-size-22"><b>Question FIVE?</b></p>
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" style="color: black; font-weight:bold" class="bi bi-chevron-down" viewBox="0 0 16 16">
+          <path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/>
+        </svg>
+      </div>
+    </div>
+  </p>
+  <div class="collapse" id="collapseExample5" data-bs-parent="#faqAccordion"> <!-- Added data-bs-parent -->
+    <div class="card card-body font-size-18">
+      It totally depends on you. If you have an efficient budget and want to spend it, you can hire someone to create your Website. But if you do not have any budget or want to test your business without spending much budget, then you can consider using Lapaas Store.
+    </div>
+  </div>
+
+  <div class="hr-tag"></div>
+
+  <p class="d-inline-flex gap-1">
+    <div data-bs-toggle="collapse" data-bs-target="#collapseExample6" aria-expanded="false" aria-controls="collapseExample6">
+      <div class="arrow-one">
+        <p class="font-size-22"><b>Question SIX?</b></p>
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-chevron-down" viewBox="0 0 16 16">
+          <path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/>
+        </svg>
+      </div>
+    </div>
+  </p>
+  <div class="collapse" id="collapseExample6" data-bs-parent="#faqAccordion"> <!-- Added data-bs-parent -->
+    <div class="card card-body font-size-18">
+      There are several ways to manage your orders. There are standalone order management software that help you to manage 15,000 orders a day. But if you have less orders, then you can use even WhatsApp to manage your orders.
+    </div>
+  </div>
+
+  <div class="hr-tag"></div>
   
-</p>
-<div class="collapse" id="collapseExample5">
-  <div class="card card-body font-size-18">
-It totally depends on you. If you have an efficient budget and want to spend it, you can hire someone to create your Website. But if you do not have any budget or want to test your business without spending much budget, then you can consider using Lapaas Store.  </div>
-</div>
-</div>
-<div class="hr-tag"></div>
-                <p class="d-inline-flex gap-1">
-  <div data-bs-toggle="collapse" data-bs-target="#collapseExample6" aria-expanded="false" aria-controls="collapseExample">
-   <div class="arrow-one"><p class="font-size-22"><b>Question SIX?</b></p>
-    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" style="color: black; font-weight:bold" class="bi bi-chevron-down" viewBox="0 0 16 16">
-  <path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/>
-</svg>
-</div>
-  
-</p>
-<div class="collapse" id="collapseExample6">
-  <div class="card card-body font-size-18">
-There are several ways to manage your orders. There are standalone order management software that help you to manage 15,000 orders a day. But if you have less orders, then you can use even WhatsApp to manage your orders.  </div>
-</div>
-</div>
-<div class="hr-tag"></div>
-                <p class="d-inline-flex gap-1">
-  <div data-bs-toggle="collapse" data-bs-target="#collapseExample7" aria-expanded="false" aria-controls="collapseExample">
-   <div class="arrow-one"><p class="font-size-22"><b>Question SEVEN?</b></p>
-    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" style="color: black; font-weight:bold" class="bi bi-chevron-down" viewBox="0 0 16 16">
-  <path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/>
-</svg>
-</div>
-</p>
-<div class="collapse" id="collapseExample7">
-  <div class="card card-body font-size-18">
-There are many ways to increase your sales. You can create a website, run a marketing campaign, create better customer experience etc. to increase your sales.  </div>
-</div>
-</div>
-<div class="hr-tag"></div>
-                <p class="d-inline-flex gap-1">
-  <div data-bs-toggle="collapse" data-bs-target="#collapseExample8" aria-expanded="false" aria-controls="collapseExample">
-   <div class="arrow-one"><p class="font-size-22"><b>Question EIGHT?</b></p>
-    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" style="color: black; font-weight:bold" class="bi bi-chevron-down" viewBox="0 0 16 16">
-  <path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/>
-</svg>
-</div>
-</p>
-<div class="collapse" id="collapseExample8">
-  <div class="card card-body font-size-18">
-If you do not want to spend money for creating a professional website, you can consider us. We help you to reach out to local customers. It also creates your authority and trust in front of your customers. You can easily manage your existing and new customers with Lapaas Store.
-</div>
-</div>
-</div>
-</div>
-<!-- ******************************** -->
+
+    <p class="d-inline-flex gap-1">
+    <div data-bs-toggle="collapse" data-bs-target="#collapseExample7" aria-expanded="false" aria-controls="collapseExample7">
+      <div class="arrow-one">
+        <p class="font-size-22"><b>Question SEVEN?</b></p>
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" style="color: black; font-weight:bold" class="bi bi-chevron-down" viewBox="0 0 16 16">
+          <path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/>
+        </svg>
+      </div>
+    </div>
+  </p>
+  <div class="collapse" id="collapseExample7" data-bs-parent="#faqAccordion"> <!-- Added data-bs-parent -->
+    <div class="card card-body font-size-18">
+      There are many ways to increase your sales. You can create a website, run a marketing campaign, create better customer experience etc. to increase your sales.
+    </div>
+  </div>
+
+  <div class="hr-tag"></div>
+
+  <p class="d-inline-flex gap-1">
+    <div data-bs-toggle="collapse" data-bs-target="#collapseExample8" aria-expanded="false" aria-controls="collapseExample8">
+      <div class="arrow-one">
+        <p class="font-size-22"><b>Question EIGHT?</b></p>
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-chevron-down" viewBox="0 0 16 16">
+          <path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/>
+        </svg>
+      </div>
+    </div>
+  </p>
+  <div class="collapse" id="collapseExample8" data-bs-parent="#faqAccordion"> <!-- Added data-bs-parent -->
+    <div class="card card-body font-size-18">
+      If you do not want to spend money for creating a professional website, you can consider us. We help you to reach out to local customers. It also creates your authority and trust in front of your customers. You can easily manage your existing and new customers with Lapaas Store.
+    </div>
+  </div>
+
+  <div class="hr-tag"></div>
+  </div>
+
 <div class="footer1 box-flex">
     <div class="copy-one">
         <div class="wid-60">
