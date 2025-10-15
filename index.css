@@ -264,8 +264,14 @@ input::placeholder{
 .navbarToggleExternalContent,.navbar{
     display: none;
 }
+.header-middle1{
+    display: none;
+}
 @media screen and (max-width:760px){
-    .header-middle,.h-button{
+    .header-middle1{
+    display: contents;
+}
+    .header-middle,.b1{
         display: none;
     }
     .navbar{
@@ -286,9 +292,10 @@ input::placeholder{
     }
     .search-box,.color1{
         width: 100%;
-        padding: 10px 0px 10px 0px;
+        /* padding: 10px 0px 10px 0px; */
+        padding: 20px 0px 20px 0px;
         align-content: center ;
-        align-items: center;
+        /* align-items: center; */
         font-size: 15px;
     }
     .search1{
@@ -337,8 +344,9 @@ input::placeholder{
     .font-size-18{
         font-size: 20px;
     }
-    .color1{
-        padding: 20px 0px 20px 0px;
+     .color1{
+         padding: 20px 0px 20px 0px; 
         width: 65%;
-    }
+        height: 100% !important;
+    } 
 }
